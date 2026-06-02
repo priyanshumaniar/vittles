@@ -1,0 +1,116 @@
+# ─────────────────────────────────────────────────────────────────────
+# Vittles — root .gitignore (covers Python/Django backend + Flutter mobile)
+# ─────────────────────────────────────────────────────────────────────
+
+# ── Environment & secrets ────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+credentials.*
+
+# ── Python / Django ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# virtualenvs
+venv/
+.venv/
+env/
+ENV/
+.pipenv/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+backend/media/
+backend/staticfiles/
+backend/staticfiles_collected/
+
+# Pipenv
+Pipfile.lock
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ── Flutter / Dart ───────────────────────────────────────────────────
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/.metadata
+mobile/.fvm/
+mobile/coverage/
+mobile/devtools_options.yaml
+
+# Flutter generated
+mobile/lib/generated_plugin_registrant.dart
+
+# iOS
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/Flutter/App.framework
+mobile/ios/Flutter/ephemeral/
+mobile/ios/.generated/
+
+# Android
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/captures/
+mobile/android/gradlew
+mobile/android/gradlew.bat
+mobile/android/.cxx/
+
+# macOS desktop
+mobile/macos/Flutter/ephemeral/
+
+# Linux desktop
+mobile/linux/flutter/ephemeral/
+
+# Windows desktop
+mobile/windows/flutter/ephemeral/
+
+# Web
+mobile/web/.dart_tool/
+
+# ── IDE / editor ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.history/
+
+# ── OS junk ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Large / binary outputs ───────────────────────────────────────────
+*.zip
+*.tar.gz
+*.7z
+*.exe
+*.dll
+*.dylib
+*.so
+
+# ── Anything > 50 MB is intentionally not tracked ────────────────────

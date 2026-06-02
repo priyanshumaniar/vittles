@@ -1,0 +1,21 @@
+# Vittles backend — Python dependencies
+# Pinned to versions that work with Python 3.10–3.12
+
+# Web framework
+Django>=5.0,<5.1
+django-pandas>=0.6.7
+django-select2>=8.1
+
+# LLM / AI agent layer
+crewai>=0.30,<1.0
+
+# Data + recipe matching
+pandas>=2.1
+scikit-learn>=1.4
+numpy>=1.26
+
+# Image handling (used by views & ingredient form previews)
+Pillow>=10.0
+
+# Environment variable loading
+python-dotenv>=1.0
